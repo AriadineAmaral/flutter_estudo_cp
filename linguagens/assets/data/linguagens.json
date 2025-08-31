@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Python",
+    "logo": "assets/images/python.png",
+    "description": "Linguagem de alto nível, muito usada em ciência de dados, inteligência artificial, automação e desenvolvimento web."
+  },
+  {
+    "id": 2,
+    "name": "JavaScript",
+    "logo": "assets/images/javascript.png",
+    "description": "Linguagem essencial para o desenvolvimento web, utilizada tanto no front-end quanto no back-end com Node.js."
+  },
+  {
+    "id": 3,
+    "name": "Java",
+    "logo": "assets/images/java.png",
+    "description": "Muito utilizada em aplicações corporativas, Android e sistemas de grande escala devido à sua robustez e portabilidade."
+  },
+  {
+    "id": 4,
+    "name": "Flutter",
+    "logo": "assets/images/flutter.png",
+    "description": "Framework multiplataforma criado pelo Google, usado para desenvolver aplicativos móveis, web e desktop com a linguagem Dart."
+  },
+  {
+    "id": 5,
+    "name": "Dart",
+    "logo": "assets/images/dart.png",
+    "description": "Linguagem desenvolvida pelo Google, otimizada para construir aplicativos modernos, sendo a base do framework Flutter."
+  },
+  {
+    "id": 6,
+    "name": "Go",
+    "logo": "assets/images/go.png",
+    "description": "Desenvolvida pelo Google, é conhecida pela simplicidade, velocidade de compilação e uso em sistemas distribuídos."
+  },
+  {
+    "id": 7,
+    "name": "Ruby",
+    "logo": "assets/images/ruby.png",
+    "description": "Popular pelo framework Ruby on Rails, é muito usada para desenvolvimento web ágil."
+  },
+  {
+    "id": 8,
+    "name": "PHP",
+    "logo": "assets/images/php.png",
+    "description": "Uma das linguagens mais utilizadas para desenvolvimento web, principalmente em sites e sistemas baseados em WordPress."
+  },
+  {
+    "id": 9,
+    "name": "Swift",
+    "logo": "assets/images/swift.png",
+    "description": "Linguagem oficial da Apple para o desenvolvimento de aplicativos iOS e macOS."
+  },
+  {
+    "id": 10,
+    "name": "Kotlin",
+    "logo": "assets/images/kotlin.png",
+    "description": "Linguagem moderna e oficial para desenvolvimento Android, compatível com Java."
+  }
+]
